@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Feliz Navidad — Warm Holiday Greetings</title>
+  <meta name="description" content="¡Feliz Navidad! Próspero Año y Felicidad — a warm festive holiday greeting page featuring original license-free seasonal photography and an interactive holiday card.">
+  <meta property="og:title" content="Feliz Navidad — Warm Holiday Greetings">
+  <meta property="og:description" content="Próspero Año y Felicidad — wishing you warmth, light, and joy this holiday season.">
+  <meta property="og:image" content="/images/hero-nochebuena.jpg">
+  <meta property="og:type" content="website">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/index.css">
+</head>
+<body>
+  <canvas id="snow-canvas" aria-hidden="true"></canvas>
+
+  <header class="site-header" id="site-header">
+    <div class="container nav-bar">
+      <a href="#top" class="brand-mark" aria-label="Feliz Navidad home">
+        <svg class="brand-star" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+          <path d="M12 2L14.4 9.6L22 12L14.4 14.4L12 22L9.6 14.4L2 12L9.6 9.6L12 2Z"/>
+        </svg>
+        <span>Feliz Navidad</span>
+      </a>
+
+      <nav class="nav-links" aria-label="Primary navigation">
+        <a href="#gallery" class="nav-link">Seasonal Gallery</a>
+        <a href="#wish-card" class="nav-link">Send a Wish</a>
+      </nav>
+
+      <div class="nav-controls">
+        <button type="button" class="icon-toggle" id="music-toggle" aria-pressed="false" aria-label="Play Feliz Navidad music box chimes">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M9 18V5l12-2v13"/>
+            <circle cx="6" cy="18" r="3"/>
+            <circle cx="18" cy="16" r="3"/>
+          </svg>
+          <span id="music-label">Play Chimes</span>
+        </button>
+
+        <button type="button" class="icon-toggle" id="snow-toggle" aria-pressed="true" aria-label="Toggle gentle snowfall">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <line x1="12" y1="2" x2="12" y2="22"/>
+            <line x1="2" y1="12" x2="22" y2="12"/>
+            <line x1="4.93" y1="4.93" x2="19.07" y2="19.07"/>
+            <line x1="19.07" y1="4.93" x2="4.93" y2="19.07"/>
+          </svg>
+          <span id="snow-label">Snowfall On</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Hero Section -->
+    <section class="hero" aria-labelledby="hero-heading">
+      <div class="hero-media">
+        <img
+          src="/images/hero-nochebuena.jpg"
+          alt="A twilight stone courtyard illuminated by warm glowing paper farolito lanterns, evergreen pine garlands, and red poinsettia blooms"
+          fetchpriority="high"
+        >
+      </div>
+      <div class="hero-overlay" aria-hidden="true"></div>
+
+      <div class="container hero-content">
+        <p class="eyebrow">Nochebuena · December 2026</p>
+        <h1 class="hero-title" id="hero-heading">¡Feliz <em>Navidad</em>!</h1>
+        <p class="hero-subtitle">Próspero Año y Felicidad</p>
+        <p class="hero-lead">
+          May your home glow with candlelight, good company, and quiet wonder.
+          From our first corner of the web on Cloudflare to wherever you are celebrating—warmest wishes for the season.
+        </p>
+
+        <div class="hero-actions">
+          <a href="#gallery" class="btn btn-primary" id="hero-explore-btn">
+            Explore the Gallery
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <line x1="12" y1="5" x2="12" y2="19"/>
+              <polyline points="19 12 12 19 5 12"/>
+            </svg>
+          </a>
+          <a href="#wish-card" class="btn btn-ghost-light" id="hero-wish-btn">
+            Write a Holiday Card
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Editorial Holiday Photo Gallery -->
+    <section class="section gallery-section" id="gallery" aria-labelledby="gallery-heading">
+      <div class="container">
+        <header class="section-header reveal">
+          <div>
+            <p class="section-kicker">Postcards of the Season</p>
+            <h2 class="section-title" id="gallery-heading">Warmth in Every Detail</h2>
+          </div>
+          <p class="section-intro">
+            Original, license-free holiday photographs celebrating Nochebuena traditions—click any frame to view it in full detail.
+          </p>
+        </header>
+
+        <div class="gallery-grid">
+          <figure class="gallery-item reveal">
+            <button
+              type="button"
+              class="gallery-trigger"
+              id="gallery-card-1"
+              data-lightbox-index="1"
+              aria-label="Open full-size view of Heirloom Glass Ornaments"
+            >
+              <img
+                src="/images/holiday-ornaments.jpg"
+                alt="Handcrafted crimson and antique gold blown-glass ornaments resting among pine branches, dried orange slices, cinnamon sticks, and beeswax candles on linen"
+                loading="lazy"
+              >
+              <span class="gallery-expand">View Full Photo</span>
+            </button>
+            <figcaption class="gallery-caption">
+              <div class="gallery-title-row">
+                <h3 class="gallery-title">Heirloom Glass &amp; Spice</h3>
+                <span class="gallery-tag">Nochebuena</span>
+              </div>
+              <p class="gallery-desc">
+                Crimson blown glass, evergreen pine boughs, dried citrus, and cinnamon sticks bathed in soft beeswax candlelight.
+              </p>
+            </figcaption>
+          </figure>
+
+          <figure class="gallery-item reveal">
+            <button
+              type="button"
+              class="gallery-trigger"
+              id="gallery-card-2"
+              data-lightbox-index="2"
+              aria-label="Open full-size view of The Nochebuena Table"
+            >
+              <img
+                src="/images/festive-table.jpg"
+                alt="Steaming ceramic mugs of spiced hot chocolate with cinnamon sticks beside golden sugar-dusted buñuelos, glowing taper candles, and poinsettias"
+                loading="lazy"
+              >
+              <span class="gallery-expand">View Full Photo</span>
+            </button>
+            <figcaption class="gallery-caption">
+              <div class="gallery-title-row">
+                <h3 class="gallery-title">Chocolate &amp; Buñuelos</h3>
+                <span class="gallery-tag">La Mesa</span>
+              </div>
+              <p class="gallery-desc">
+                Steaming mugs of spiced hot chocolate and crisp sugar-dusted buñuelos gathered around a candlelit wooden table.
+              </p>
+            </figcaption>
+          </figure>
+
+          <figure class="gallery-item reveal">
+            <button
+              type="button"
+              class="gallery-trigger"
+              id="gallery-card-3"
+              data-lightbox-index="3"
+              aria-label="Open full-size view of Twilight Cobblestones"
+            >
+              <img
+                src="/images/winter-village.jpg"
+                alt="A snow-dusted cobblestone street at winter twilight with glowing golden windows, evergreen wreaths on wooden doors, and drifting snowflakes"
+                loading="lazy"
+              >
+              <span class="gallery-expand">View Full Photo</span>
+            </button>
+            <figcaption class="gallery-caption">
+              <div class="gallery-title-row">
+                <h3 class="gallery-title">Twilight Cobblestones</h3>
+                <span class="gallery-tag">Invierno</span>
+              </div>
+              <p class="gallery-desc">
+                Fresh snow, glowing arched windows, and evergreen wreaths welcoming travelers home on a quiet December evening.
+              </p>
+            </figcaption>
+          </figure>
+        </div>
+
+        <div class="gallery-note reveal">
+          <span>All four photographs are original, license-free holiday artworks bundled directly on Cloudflare's edge.</span>
+          <button type="button" class="text-link-btn" id="open-courtyard-photo" data-lightbox-index="0">
+            Inspect the Courtyard Hero Photo &rarr;
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Interactive Holiday Card Composer -->
+    <section class="section wish-section" id="wish-card" aria-labelledby="wish-heading">
+      <div class="container">
+        <header class="section-header reveal">
+          <div>
+            <p class="section-kicker">Interactive Stationery</p>
+            <h2 class="section-title" id="wish-heading">Personalize a Greeting</h2>
+          </div>
+          <p class="section-intro">
+            Switch between bilingual, Spanish, or English blessings, add a name, and copy or print a timeless holiday note.
+          </p>
+        </header>
+
+        <div class="wish-layout">
+          <form class="composer-form reveal" id="wish-form" novalidate>
+            <div class="lang-tabs" role="tablist" aria-label="Greeting language">
+              <button type="button" class="lang-tab" role="tab" id="tab-bilingual" data-lang="bilingual" aria-selected="true">Bilingual</button>
+              <button type="button" class="lang-tab" role="tab" id="tab-es" data-lang="es" aria-selected="false">Español</button>
+              <button type="button" class="lang-tab" role="tab" id="tab-en" data-lang="en" aria-selected="false">English</button>
+            </div>
+
+            <div class="field-row">
+              <div class="field">
+                <label for="input-to">To</label>
+                <input type="text" id="input-to" name="to" value="Dear Friend" maxlength="48" autocomplete="off">
+              </div>
+
+              <div class="field">
+                <label for="input-from">From</label>
+                <input type="text" id="input-from" name="from" value="With warmth &amp; joy" maxlength="48" autocomplete="off">
+              </div>
+            </div>
+
+            <div class="field">
+              <label for="input-message">Holiday Note</label>
+              <textarea id="input-message" name="message" maxlength="240">¡Feliz Navidad y Próspero Año Nuevo! Wishing you peace, bright lanterns, and joyful moments with everyone you love.</textarea>
+            </div>
+
+            <div class="composer-actions">
+              <button type="button" class="btn btn-primary" id="copy-wish-btn">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <rect x="9" y="9" width="13" height="13" rx="2" ry="2"/>
+                  <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/>
+                </svg>
+                Copy Greeting
+              </button>
+              <button type="button" class="btn btn-outline-dark" id="print-wish-btn">
+                Print Card
+              </button>
+              <span class="copy-feedback" id="copy-feedback" role="status" aria-live="polite">Copied to clipboard!</span>
+            </div>
+          </form>
+
+          <article class="stationery-card reveal" aria-label="Live holiday card preview">
+            <div class="stationery-frame">
+              <svg class="stationery-ornament" viewBox="0 0 32 32" fill="currentColor" aria-hidden="true">
+                <path d="M16 2L18.9 13.1L30 16L18.9 18.9L16 30L13.1 18.9L2 16L13.1 13.1L16 2Z"/>
+              </svg>
+              <p class="stationery-to" id="preview-to">For Dear Friend</p>
+              <h3 class="stationery-heading" id="preview-heading">¡Feliz Navidad!</h3>
+              <div class="stationery-rule" aria-hidden="true"></div>
+              <p class="stationery-message" id="preview-message">
+                ¡Feliz Navidad y Próspero Año Nuevo! Wishing you peace, bright lanterns, and joyful moments with everyone you love.
+              </p>
+              <p class="stationery-from" id="preview-from">— With warmth &amp; joy</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span class="footer-brand">¡Feliz Navidad!</span>
+      <p class="footer-meta">First app deployed on Cloudflare Workers · Original license-free photography</p>
+    </div>
+  </footer>
+
+  <!-- Accessible Lightbox Modal -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-labelledby="lightbox-title" hidden>
+    <div class="lightbox-dialog">
+      <div class="lightbox-stage">
+        <img id="lightbox-img" src="" alt="">
+      </div>
+      <div class="lightbox-bar">
+        <div>
+          <h3 class="lightbox-title" id="lightbox-title"></h3>
+          <p class="lightbox-desc" id="lightbox-desc"></p>
+        </div>
+        <div class="lightbox-actions">
+          <button type="button" class="lightbox-btn" id="lightbox-prev" aria-label="Previous photograph">
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <polyline points="15 18 9 12 15 6"/>
+            </svg>
+          </button>
+          <button type="button" class="lightbox-btn" id="lightbox-next" aria-label="Next photograph">
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <polyline points="9 18 15 12 9 6"/>
+            </svg>
+          </button>
+          <button type="button" class="lightbox-btn" id="lightbox-close" aria-label="Close photo viewer">
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <line x1="18" y1="6" x2="6" y2="18"/>
+              <line x1="6" y1="6" x2="18" y2="18"/>
+            </svg>
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="/app.js" defer></script>
+</body>
+</html>
